@@ -1,4 +1,4 @@
-[Clone And Contribute 🧬]()
-[Python Setup 🐍]()
-[Slack API Notes]()
-[NGROK | Web Server]()
+- [Clone And Contribute 🧬]()
+- [Python Setup 🐍]()
+- [Slack API Notes]()
+- [NGROK | Web Server]()
