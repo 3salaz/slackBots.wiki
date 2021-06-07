@@ -1,0 +1,1 @@
+Notes on the slack api and types of data we can return and manipulate.
