@@ -1,4 +1,1 @@
-- [Clone And Contribute 🧬]()
-- [Python Setup 🐍]()
-- [Slack API Notes]()
-- [NGROK | Web Server]()
+- [Post An Issue](https://github.com/3salaz/slackBots/issues)
